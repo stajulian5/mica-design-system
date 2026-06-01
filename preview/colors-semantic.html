@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 20px; background: var(--surface-page); font-family: var(--font-body); }
+  .row { display: flex; gap: 8px; }
+  .pair { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+  .swatch { border-radius: var(--radius-sm); height: 40px; }
+  .swatch-bg { height: 28px; border: 1px solid rgba(0,0,0,0.06); }
+  .swatch-info { padding: 4px 0 0; }
+  .swatch-name { font-size: 12px; font-weight: 600; color: var(--neutral-700); }
+  .swatch-hex  { font-size: 11px; color: var(--neutral-400); font-family: monospace; }
+  .chip { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 9999px; font-size: 12px; font-weight: 600; margin-top: 6px; }
+</style>
+</head><body>
+<div class="row">
+  <div class="pair">
+    <div class="swatch" style="background:#21a484;"></div>
+    <div class="swatch-bg" style="background:#d1f5ec; border-radius: var(--radius-sm);"></div>
+    <div class="swatch-info"><div class="swatch-name">Success</div><div class="swatch-hex">#21a484</div></div>
+    <span class="chip" style="background:#d1f5ec;color:#21a484;">Aprobado</span>
+  </div>
+  <div class="pair">
+    <div class="swatch" style="background:#f59e0b;"></div>
+    <div class="swatch-bg" style="background:#fef3c7; border-radius: var(--radius-sm);"></div>
+    <div class="swatch-info"><div class="swatch-name">Warning</div><div class="swatch-hex">#f59e0b</div></div>
+    <span class="chip" style="background:#fef3c7;color:#b45309;">Pendiente</span>
+  </div>
+  <div class="pair">
+    <div class="swatch" style="background:#ef4444;"></div>
+    <div class="swatch-bg" style="background:#fee2e2; border-radius: var(--radius-sm);"></div>
+    <div class="swatch-info"><div class="swatch-name">Error</div><div class="swatch-hex">#ef4444</div></div>
+    <span class="chip" style="background:#fee2e2;color:#dc2626;">Rechazado</span>
+  </div>
+  <div class="pair">
+    <div class="swatch" style="background:#3b82f6;"></div>
+    <div class="swatch-bg" style="background:#dbeafe; border-radius: var(--radius-sm);"></div>
+    <div class="swatch-info"><div class="swatch-name">Info</div><div class="swatch-hex">#3b82f6</div></div>
+    <span class="chip" style="background:#dbeafe;color:#2563eb;">En revisión</span>
+  </div>
+</div>
+</body></html>

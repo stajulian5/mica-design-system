@@ -1,0 +1,266 @@
+/* ============================================================
+   MICA DESIGN SYSTEM — colors_and_type.css
+   Design tokens: colors, typography, spacing, radii, shadows
+   ============================================================ */
+
+/* Inter + Rubik — no local files; load from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rubik:wght@400;500;600;700&display=swap');
+
+/* ─── FRAUNCES (standard) — variable font, full weight range ──── */
+@font-face { font-family:'Fraunces'; src:url('fonts/Fraunces-VariableFont_SOFT_WONK_opsz_wght.ttf') format('truetype-variations'); font-weight:100 900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Fraunces'; src:url('fonts/Fraunces-Italic-VariableFont_SOFT_WONK_opsz_wght.ttf') format('truetype-variations'); font-weight:100 900; font-style:italic; font-display:swap; }
+
+/* ─── FRAUNCES SOFT ─────────────────────────────────────────── */
+@font-face { font-family:'Fraunces Soft'; src:url('fonts/Fraunces_72pt_Soft-Thin.ttf') format('truetype'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Fraunces Soft'; src:url('fonts/Fraunces_72pt_Soft-ThinItalic.ttf') format('truetype'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Fraunces Soft'; src:url('fonts/Fraunces_72pt_Soft-Light.ttf') format('truetype'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Fraunces Soft'; src:url('fonts/Fraunces_72pt_Soft-LightItalic.ttf') format('truetype'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Fraunces Soft'; src:url('fonts/Fraunces_72pt_Soft-Regular.ttf') format('truetype'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Fraunces Soft'; src:url('fonts/Fraunces_72pt_Soft-Italic.ttf') format('truetype'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Fraunces Soft'; src:url('fonts/Fraunces_72pt_Soft-SemiBold.ttf') format('truetype'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Fraunces Soft'; src:url('fonts/Fraunces_72pt_Soft-SemiBoldItalic.ttf') format('truetype'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Fraunces Soft'; src:url('fonts/Fraunces_72pt_Soft-Bold.ttf') format('truetype'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Fraunces Soft'; src:url('fonts/Fraunces_72pt_Soft-BoldItalic.ttf') format('truetype'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Fraunces Soft'; src:url('fonts/Fraunces_72pt_Soft-Black.ttf') format('truetype'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Fraunces Soft'; src:url('fonts/Fraunces_72pt_Soft-BlackItalic.ttf') format('truetype'); font-weight:900; font-style:italic; font-display:swap; }
+
+/* ─── FRAUNCES SUPERSOFT ────────────────────────────────────── */
+@font-face { font-family:'Fraunces SuperSoft'; src:url('fonts/Fraunces_72pt_SuperSoft-Thin.ttf') format('truetype'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Fraunces SuperSoft'; src:url('fonts/Fraunces_72pt_SuperSoft-ThinItalic.ttf') format('truetype'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Fraunces SuperSoft'; src:url('fonts/Fraunces_72pt_SuperSoft-Light.ttf') format('truetype'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Fraunces SuperSoft'; src:url('fonts/Fraunces_72pt_SuperSoft-LightItalic.ttf') format('truetype'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Fraunces SuperSoft'; src:url('fonts/Fraunces_72pt_SuperSoft-Regular.ttf') format('truetype'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Fraunces SuperSoft'; src:url('fonts/Fraunces_72pt_SuperSoft-Italic.ttf') format('truetype'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Fraunces SuperSoft'; src:url('fonts/Fraunces_72pt_SuperSoft-SemiBold.ttf') format('truetype'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Fraunces SuperSoft'; src:url('fonts/Fraunces_72pt_SuperSoft-SemiBoldItalic.ttf') format('truetype'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Fraunces SuperSoft'; src:url('fonts/Fraunces_72pt_SuperSoft-Bold.ttf') format('truetype'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Fraunces SuperSoft'; src:url('fonts/Fraunces_72pt_SuperSoft-BoldItalic.ttf') format('truetype'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Fraunces SuperSoft'; src:url('fonts/Fraunces_72pt_SuperSoft-Black.ttf') format('truetype'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Fraunces SuperSoft'; src:url('fonts/Fraunces_72pt_SuperSoft-BlackItalic.ttf') format('truetype'); font-weight:900; font-style:italic; font-display:swap; }
+
+/* ─── COLOR TOKENS ─────────────────────────────────────────── */
+:root {
+  /* Brand greens */
+  --green-primary:    #21a484;
+  --green-primary-dark: #178a6e;
+  --green-primary-light: #d1f5ec;
+  --green-accent:     #72dda3;
+  --green-accent-dark: #50c988;
+  --green-accent-light: #e6faf0;
+
+  /* Secondary pastels */
+  --baby-blue:        #bbe3e3;
+  --baby-blue-dark:   #7fcece;
+  --baby-blue-light:  #eaf6f6;
+  --baby-pink:        #f9d3cd;
+  --baby-pink-dark:   #f2aea5;
+  --baby-pink-light:  #fdf1ef;
+  --orange-mica:      #f3ce98;
+  --orange-mica-dark: #ecb86a;
+  --orange-mica-light:#fdf4e3;
+
+  /* Neutrals */
+  --neutral-900:      #111827;
+  --neutral-800:      #1f2937;
+  --neutral-700:      #374151;
+  --neutral-600:      #4b5563;
+  --neutral-500:      #6b7280;
+  --neutral-400:      #9ca3af;
+  --neutral-300:      #d1d5db;
+  --neutral-200:      #e5e7eb;
+  --neutral-100:      #f3f4f6;
+  --neutral-50:       #f9fafb;
+  --white:            #ffffff;
+
+  /* Semantic states */
+  --success:          #21a484;
+  --success-bg:       #d1f5ec;
+  --warning:          #f59e0b;
+  --warning-bg:       #fef3c7;
+  --error:            #ef4444;
+  --error-bg:         #fee2e2;
+  --info:             #3b82f6;
+  --info-bg:          #dbeafe;
+
+  /* Surfaces */
+  --surface-page:     #fafafa;
+  --surface-card:     #ffffff;
+  --surface-sidebar:  #f9fafb;
+  --border-default:   #e5e7eb;
+  --border-strong:    #d1d5db;
+
+/* ─── TYPOGRAPHY TOKENS ────────────────────────────────────── */
+  /* Font families */
+  /* Wordmark: Rubik Medium (logo); Headers: Fraunces; Body: Inter */
+  --font-wordmark:    'Rubik', system-ui, sans-serif;
+  --font-display:     'Fraunces', Georgia, serif;
+  --font-display-soft:'Fraunces Soft', 'Fraunces', Georgia, serif;
+  --font-display-supersoft:'Fraunces SuperSoft', 'Fraunces', Georgia, serif;
+  --font-body:        'Inter', system-ui, sans-serif;
+
+  /* Font sizes */
+  --text-xs:   12px;
+  --text-sm:   14px;
+  --text-base: 16px;
+  --text-lg:   18px;
+  --text-xl:   20px;
+  --text-2xl:  24px;
+  --text-3xl:  30px;
+  --text-4xl:  36px;
+  --text-5xl:  48px;
+
+  /* Font weights */
+  --weight-regular: 400;
+  --weight-medium:  500;
+  --weight-semibold:600;
+  --weight-bold:    700;
+
+  /* Line heights */
+  --leading-tight:  1.2;
+  --leading-snug:   1.35;
+  --leading-normal: 1.5;
+  --leading-relaxed:1.65;
+
+  /* Letter spacing */
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0em;
+  --tracking-wide:  0.04em;
+  --tracking-wider: 0.08em;
+
+/* ─── SPACING TOKENS ───────────────────────────────────────── */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+/* ─── BORDER RADIUS ─────────────────────────────────────────── */
+  --radius-sm:   6px;
+  --radius-md:   10px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+  --radius-full: 9999px;
+
+/* ─── SHADOWS ───────────────────────────────────────────────── */
+  --shadow-sm:  0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md:  0 4px 12px rgba(0,0,0,0.08);
+  --shadow-lg:  0 8px 24px rgba(0,0,0,0.10);
+  --shadow-xl:  0 16px 40px rgba(0,0,0,0.12);
+  --shadow-focus: 0 0 0 3px rgba(33,164,132,0.25);
+
+/* ─── TRANSITIONS ───────────────────────────────────────────── */
+  --transition-fast:   150ms ease-out;
+  --transition-normal: 200ms ease-out;
+  --transition-slow:   300ms ease-out;
+}
+
+/* ─── SEMANTIC ELEMENT STYLES ──────────────────────────────── */
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: var(--weight-regular);
+  color: var(--neutral-900);
+  background: var(--surface-page);
+  line-height: var(--leading-normal);
+  -webkit-font-smoothing: antialiased;
+  text-wrap: pretty;
+}
+
+h1, .h1 {
+  font-family: var(--font-display);
+  font-size: var(--text-4xl);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--neutral-900);
+}
+
+h2, .h2 {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-tight);
+  color: var(--neutral-900);
+}
+
+h3, .h3 {
+  font-family: var(--font-body);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  color: var(--neutral-900);
+}
+
+h4, .h4 {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-normal);
+  color: var(--neutral-900);
+}
+
+p, .body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-relaxed);
+  color: var(--neutral-700);
+}
+
+.body-sm {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-normal);
+  color: var(--neutral-600);
+}
+
+.caption {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-regular);
+  color: var(--neutral-500);
+  line-height: var(--leading-normal);
+}
+
+.label {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  color: var(--neutral-500);
+}
+
+.display {
+  font-family: var(--font-display);
+  font-size: var(--text-5xl);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+}
+
+/* ─── UTILITY CLASSES ──────────────────────────────────────── */
+
+.text-primary   { color: var(--green-primary); }
+.text-success   { color: var(--success); }
+.text-warning   { color: var(--warning); }
+.text-error     { color: var(--error); }
+.text-muted     { color: var(--neutral-400); }
+
+.surface-card {
+  background: var(--surface-card);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-6);
+}

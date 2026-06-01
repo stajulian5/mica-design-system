@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 20px; background: var(--surface-page); font-family: var(--font-body); }
+  .field-group { margin-bottom: 14px; }
+  label { display: block; font-size: 12px; font-weight: 600; color: var(--neutral-700); margin-bottom: 5px; }
+  input, select { width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1.5px solid var(--neutral-200); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 14px; color: var(--neutral-900); background: white; outline: none; transition: border-color 150ms; }
+  input:focus, select:focus { border-color: var(--green-primary); box-shadow: 0 0 0 3px rgba(33,164,132,0.15); }
+  input.error { border-color: var(--error); }
+  input.success { border-color: var(--success); }
+  .helper { font-size: 11px; margin-top: 4px; color: var(--neutral-400); }
+  .helper.err { color: var(--error); }
+  .helper.ok  { color: var(--success); }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+</style>
+</head><body>
+<div class="row2">
+  <div class="field-group">
+    <label>Nombre del inquilino</label>
+    <input type="text" placeholder="Juan García Pérez">
+  </div>
+  <div class="field-group">
+    <label>RFC</label>
+    <input type="text" placeholder="GAPJ890512AB3" class="success">
+    <div class="helper ok">RFC verificado</div>
+  </div>
+  <div class="field-group">
+    <label>Correo electrónico</label>
+    <input type="email" placeholder="juan@email.com" class="error">
+    <div class="helper err">Ingresa un correo válido</div>
+  </div>
+  <div class="field-group">
+    <label>Tipo de contrato</label>
+    <select><option>Arrendamiento residencial</option><option>Arrendamiento comercial</option></select>
+  </div>
+</div>
+</body></html>

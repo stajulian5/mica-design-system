@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 20px; background: var(--surface-page); font-family: var(--font-body); }
+  .row { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; }
+  .label { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--neutral-400); width: 72px; flex-shrink: 0; }
+  .btn { display: inline-flex; align-items: center; gap: 7px; padding: 10px 20px; border-radius: var(--radius-md); font-family: var(--font-body); font-size: 14px; font-weight: 600; border: none; cursor: pointer; }
+  .btn svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+</style>
+</head><body>
+<div class="row">
+  <div class="label">Default</div>
+  <button class="btn" style="background:#21a484;color:white;">Continuar</button>
+</div>
+<div class="row">
+  <div class="label">Hover</div>
+  <button class="btn" style="background:#178a6e;color:white;">Continuar</button>
+</div>
+<div class="row">
+  <div class="label">Focus</div>
+  <button class="btn" style="background:#21a484;color:white;box-shadow:0 0 0 3px rgba(33,164,132,0.3);">Continuar</button>
+</div>
+<div class="row">
+  <div class="label">Loading</div>
+  <button class="btn" style="background:#21a484;color:white;opacity:0.8;cursor:not-allowed;">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke-opacity="0.3"/><path d="M12 2a10 10 0 0 1 10 10" stroke-opacity="0.9"/></svg>
+    Verificando…
+  </button>
+</div>
+<div class="row">
+  <div class="label">Disabled</div>
+  <button class="btn" style="background:#d1d5db;color:#9ca3af;cursor:not-allowed;">Continuar</button>
+</div>
+<div class="row">
+  <div class="label">Icon</div>
+  <button class="btn" style="background:#21a484;color:white;">
+    <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+    Aprobar inquilino
+  </button>
+</div>
+</body></html>

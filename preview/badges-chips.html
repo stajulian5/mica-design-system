@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 20px; background: var(--surface-page); font-family: var(--font-body); }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; align-items: center; }
+  .chip { display: inline-flex; align-items: center; gap: 5px; padding: 4px 12px; border-radius: 9999px; font-size: 13px; font-weight: 600; }
+  .dot { width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .label { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--neutral-400); width: 100%; margin-bottom: 4px; }
+</style>
+</head><body>
+<div class="label">Estado del proceso</div>
+<div class="row">
+  <span class="chip" style="background:#d1f5ec;color:#178a6e;"><span class="dot" style="background:#21a484;"></span>Aprobado</span>
+  <span class="chip" style="background:#fef3c7;color:#92400e;"><span class="dot" style="background:#f59e0b;"></span>Pendiente</span>
+  <span class="chip" style="background:#fee2e2;color:#991b1b;"><span class="dot" style="background:#ef4444;"></span>Rechazado</span>
+  <span class="chip" style="background:#dbeafe;color:#1d4ed8;"><span class="dot" style="background:#3b82f6;"></span>En revisión</span>
+  <span class="chip" style="background:#f3f4f6;color:#374151;"><span class="dot" style="background:#9ca3af;"></span>Inactivo</span>
+</div>
+<div class="label">Tipo / categoría</div>
+<div class="row">
+  <span class="chip" style="background:#eaf6f6;color:#178a6e;border:1px solid #bbe3e3;">KYC</span>
+  <span class="chip" style="background:#fdf4e3;color:#92400e;border:1px solid #f3ce98;">Contrato</span>
+  <span class="chip" style="background:#fdf1ef;color:#9f1239;border:1px solid #f9d3cd;">Cobranza</span>
+  <span class="chip" style="background:#f3f4f6;color:#374151;border:1px solid #e5e7eb;">Legal</span>
+</div>
+<div class="label">Prioridad</div>
+<div class="row">
+  <span class="chip" style="background:#fee2e2;color:#dc2626;">Alta</span>
+  <span class="chip" style="background:#fef3c7;color:#b45309;">Media</span>
+  <span class="chip" style="background:#f3f4f6;color:#374151;">Normal</span>
+</div>
+</body></html>

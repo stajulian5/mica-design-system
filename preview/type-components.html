@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 20px; background: var(--surface-page); font-family: var(--font-body); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .card { background: white; border: 1px solid var(--neutral-200); border-radius: var(--radius-md); padding: 16px; }
+  .tag { display: inline-block; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--neutral-400); margin-bottom: 8px; }
+</style>
+</head><body>
+<div class="grid">
+  <div class="card">
+    <div class="tag">Page title</div>
+    <div style="font-family:'Fraunces',serif;font-size:22px;font-weight:500;color:#111827;line-height:1.2;">Tus inquilinos activos</div>
+    <div style="font-size:13px;color:#6b7280;margin-top:4px;">3 investigaciones en curso</div>
+  </div>
+  <div class="card">
+    <div class="tag">Section header</div>
+    <div style="font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#9ca3af;margin-bottom:6px;">DOCUMENTOS</div>
+    <div style="font-size:15px;font-weight:600;color:#111827;">Contrato de arrendamiento</div>
+  </div>
+  <div class="card">
+    <div class="tag">Status line</div>
+    <div style="display:flex;align-items:center;gap:8px;">
+      <span style="width:8px;height:8px;border-radius:50%;background:#21a484;display:inline-block;"></span>
+      <span style="font-size:14px;font-weight:500;color:#111827;">Aprobado</span>
+    </div>
+    <div style="font-size:12px;color:#9ca3af;margin-top:4px;">Hace 2 horas · RFC verificado</div>
+  </div>
+  <div class="card">
+    <div class="tag">CTA copy</div>
+    <div style="font-size:15px;font-weight:600;color:#21a484;cursor:pointer;">Recibe tu contrato en 1 minuto →</div>
+    <div style="font-size:12px;color:#9ca3af;margin-top:4px;">Sin necesidad de salir de la app</div>
+  </div>
+</div>
+</body></html>

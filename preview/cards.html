@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 20px; background: var(--surface-page); font-family: var(--font-body); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .card { background: white; border: 1px solid var(--neutral-200); border-radius: var(--radius-md); padding: 16px; box-shadow: var(--shadow-md); }
+  .card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; }
+  .card-title { font-size: 14px; font-weight: 600; color: var(--neutral-900); }
+  .chip { padding: 3px 10px; border-radius: 9999px; font-size: 11px; font-weight: 600; }
+  .meta { font-size: 12px; color: var(--neutral-400); margin-top: 2px; }
+  .divider { height: 1px; background: var(--neutral-100); margin: 10px 0; }
+  .row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+  .row-label { font-size: 13px; color: var(--neutral-600); }
+  .row-val { font-size: 13px; font-weight: 500; color: var(--neutral-900); }
+  .action-card { background: var(--green-primary); color: white; border-radius: var(--radius-md); padding: 16px; }
+  .action-title { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+  .action-sub { font-size: 12px; opacity: 0.75; }
+  .action-btn { margin-top: 12px; display: inline-block; background: rgba(255,255,255,0.2); color: white; padding: 7px 14px; border-radius: var(--radius-sm); font-size: 12px; font-weight: 600; }
+</style>
+</head><body>
+<div class="grid">
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <div class="card-title">Juan García Pérez</div>
+        <div class="meta">Inquilino · CDMX</div>
+      </div>
+      <span class="chip" style="background:#d1f5ec;color:#178a6e;">Aprobado</span>
+    </div>
+    <div class="divider"></div>
+    <div class="row"><span class="row-label">RFC</span><span class="row-val">GAPJ890512AB3</span></div>
+    <div class="row"><span class="row-label">Score</span><span class="row-val" style="color:#21a484;">748 / 850</span></div>
+    <div class="row"><span class="row-label">Ingresos</span><span class="row-val">$45,000 / mes</span></div>
+  </div>
+  <div class="card">
+    <div class="card-header">
+      <div>
+        <div class="card-title">Contrato #2341</div>
+        <div class="meta">Listo para firma · 18 abr</div>
+      </div>
+      <span class="chip" style="background:#fef3c7;color:#92400e;">Pendiente</span>
+    </div>
+    <div class="divider"></div>
+    <div class="row"><span class="row-label">Renta mensual</span><span class="row-val">$18,500</span></div>
+    <div class="row"><span class="row-label">Vigencia</span><span class="row-val">12 meses</span></div>
+    <div class="row"><span class="row-label">Depósito</span><span class="row-val">$37,000</span></div>
+  </div>
+  <div class="action-card">
+    <div class="action-title">Cierra en 1 minuto</div>
+    <div class="action-sub">Tu contrato está listo. Solo falta la firma.</div>
+    <div class="action-btn">Ver contrato →</div>
+  </div>
+  <div class="card" style="border:2px dashed var(--neutral-200);box-shadow:none;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;min-height:100px;">
+    <div style="width:32px;height:32px;border-radius:50%;background:var(--neutral-100);display:flex;align-items:center;justify-content:center;">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+    </div>
+    <div style="font-size:13px;font-weight:600;color:#374151;">Nuevo inquilino</div>
+    <div style="font-size:11px;color:#9ca3af;">Agrega uno para empezar</div>
+  </div>
+</div>
+</body></html>

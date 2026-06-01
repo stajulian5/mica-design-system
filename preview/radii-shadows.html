@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 20px; background: var(--surface-page); font-family: var(--font-body); }
+  .section { margin-bottom: 20px; }
+  .label { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: var(--neutral-400); margin-bottom: 10px; }
+  .radii-row { display: flex; gap: 12px; align-items: flex-end; }
+  .radius-box { background: var(--green-primary); width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; }
+  .radius-name { font-size: 10px; color: var(--neutral-400); margin-top: 5px; text-align: center; }
+  .shadows-row { display: flex; gap: 16px; align-items: center; }
+  .shadow-box { background: white; width: 64px; height: 40px; border-radius: var(--radius-md); }
+</style>
+</head><body>
+<div class="section">
+  <div class="label">Border Radius</div>
+  <div class="radii-row">
+    <div>
+      <div class="radius-box" style="border-radius:6px;"></div>
+      <div class="radius-name">sm · 6px</div>
+    </div>
+    <div>
+      <div class="radius-box" style="border-radius:10px;"></div>
+      <div class="radius-name">md · 10px</div>
+    </div>
+    <div>
+      <div class="radius-box" style="border-radius:16px;"></div>
+      <div class="radius-name">lg · 16px</div>
+    </div>
+    <div>
+      <div class="radius-box" style="border-radius:24px;"></div>
+      <div class="radius-name">xl · 24px</div>
+    </div>
+    <div>
+      <div class="radius-box" style="border-radius:9999px;width:64px;height:32px;"></div>
+      <div class="radius-name">full</div>
+    </div>
+  </div>
+</div>
+<div class="section">
+  <div class="label">Elevation / Shadows</div>
+  <div class="shadows-row">
+    <div>
+      <div class="shadow-box" style="box-shadow:0 1px 3px rgba(0,0,0,0.06),0 1px 2px rgba(0,0,0,0.04);"></div>
+      <div class="radius-name">sm</div>
+    </div>
+    <div>
+      <div class="shadow-box" style="box-shadow:0 4px 12px rgba(0,0,0,0.08);"></div>
+      <div class="radius-name">md</div>
+    </div>
+    <div>
+      <div class="shadow-box" style="box-shadow:0 8px 24px rgba(0,0,0,0.10);"></div>
+      <div class="radius-name">lg</div>
+    </div>
+    <div>
+      <div class="shadow-box" style="box-shadow:0 16px 40px rgba(0,0,0,0.12);"></div>
+      <div class="radius-name">xl</div>
+    </div>
+    <div>
+      <div class="shadow-box" style="box-shadow:0 0 0 3px rgba(33,164,132,0.25);"></div>
+      <div class="radius-name">focus</div>
+    </div>
+  </div>
+</div>
+</body></html>

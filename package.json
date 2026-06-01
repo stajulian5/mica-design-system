@@ -1,0 +1,21 @@
+{
+  "name": "@mica-rent/design-system",
+  "version": "1.0.0",
+  "description": "Mica brand design system — CSS tokens, typography, fonts, and UI components for the Mica rental platform",
+  "main": "colors_and_type.css",
+  "style": "colors_and_type.css",
+  "files": [
+    "colors_and_type.css",
+    "fonts/",
+    "assets/",
+    "preview/",
+    "ui_kits/"
+  ],
+  "keywords": ["design-system", "css", "tokens", "mica", "proptech", "fintech"],
+  "author": "Mica <julian@mica.rent>",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stajulian5/mica-design-system"
+  }
+}
